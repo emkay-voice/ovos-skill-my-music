@@ -3,7 +3,7 @@
 
 emits:
   ovos.my_music.guessed:
-    when: "some music" was asked for with nothing known, so a style was taken; the skill then says how to choose
+    when: '"some music" was asked for with nothing known, so a style was taken; the skill then says how to choose'
     data: '{style, lang}'
   ovos.my_music.status.response:
     when: the control panel asked what is chosen
