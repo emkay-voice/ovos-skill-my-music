@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La meva música",
+  "description": "«Posa música» posa la música que t'agrada: els teus estils i artistes i, si no, més de l'últim que vas escoltar.",
+  "examples": [
+    "posa música",
+    "posa una mica de jazz",
+    "m'agrada el jazz",
+    "afegeix Manel a la meva música",
+    "m'agrada aquesta cançó",
+    "quina és la meva música"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

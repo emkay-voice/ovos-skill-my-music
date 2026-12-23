@@ -1,0 +1,19 @@
+{
+ "mym.title": "Meine Musik",
+ "mym.intro": "Sagst du „spiel etwas Musik“, läuft, was du hier ausgewählt hast: ein Stil oder ein Künstler nach dem anderen, gemischt. Ist nichts ausgewählt, läuft mehr von dem, was zuletzt gespielt wurde. Die Musik kommt zuerst aus deinem eigenen Musikordner und sonst von dort, wo deine Musik meist herkommt.",
+ "mym.chosen": "Du hast ausgewählt",
+ "mym.chosen.none": "Noch nichts",
+ "mym.last": "Zuletzt gespielt",
+ "mym.last.none": "Noch nichts",
+ "mym.forget": "Zuletzt Gespieltes vergessen",
+ "mym.forget.done": "Vergessen.",
+ "mym.styles": "Stile",
+ "mym.like": "Auswählen",
+ "mym.drop": "Entfernen",
+ "mym.artists": "Künstler",
+ "mym.artists.none": "Noch keine",
+ "mym.add": "Künstler hinzufügen",
+ "mym.artist": "Künstler",
+ "mym.artist.hint": "Ein Name, zum Beispiel Nena. Du kannst auch sagen: Füge Nena zu meiner Musik hinzu.",
+ "mym.add.button": "Hinzufügen"
+}

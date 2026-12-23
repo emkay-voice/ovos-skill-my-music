@@ -1,0 +1,19 @@
+{
+ "mym.title": "Min musikk",
+ "mym.intro": "Sier du «spill litt musikk», spiller den det du har valgt her: én stil eller artist om gangen, blandet. Har du ikke valgt noe, spiller den mer av det som sist ble spilt. Musikken kommer fra din egen musikkmappe først, og ellers derfra musikken din pleier å komme.",
+ "mym.chosen": "Du har valgt",
+ "mym.chosen.none": "Ingenting ennå",
+ "mym.last": "Sist spilt",
+ "mym.last.none": "Ingenting ennå",
+ "mym.forget": "Glem det som sist ble spilt",
+ "mym.forget.done": "Glemt.",
+ "mym.styles": "Stiler",
+ "mym.like": "Velg",
+ "mym.drop": "Fjern",
+ "mym.artists": "Artister",
+ "mym.artists.none": "Ingen ennå",
+ "mym.add": "Legg til en artist",
+ "mym.artist": "Artist",
+ "mym.artist.hint": "Et navn, for eksempel Vamp. Du kan også si: legg Vamp til musikken min.",
+ "mym.add.button": "Legg til"
+}

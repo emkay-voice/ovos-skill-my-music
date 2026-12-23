@@ -1,0 +1,87 @@
+{
+ "styles": {
+  "local": [
+   "música catalana",
+   "música en català"
+  ],
+  "jazz": [
+   "jazz",
+   "música jazz"
+  ],
+  "rock": [
+   "rock",
+   "música rock"
+  ],
+  "pop": [
+   "pop",
+   "música pop"
+  ],
+  "classical": [
+   "música clàssica",
+   "clàssica"
+  ],
+  "soul": [
+   "soul",
+   "música soul"
+  ],
+  "blues": [
+   "blues",
+   "música blues"
+  ],
+  "country": [
+   "country",
+   "música country"
+  ],
+  "folk": [
+   "música folk",
+   "folk",
+   "música tradicional"
+  ],
+  "electronic": [
+   "música electrònica",
+   "electrònica"
+  ],
+  "hiphop": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "música tranquil·la",
+   "música relaxant"
+  ]
+ },
+ "filler": [
+  "una mica de",
+  "més",
+  "música",
+  "bona"
+ ],
+ "music": [
+  "música",
+  "una mica de música",
+  "la meva música",
+  "bona música",
+  "una cançó",
+  "alguna cosa"
+ ],
+ "say": {
+  "added": "Ho recordaré. He afegit {what} a la teva música.",
+  "there": "Ja és a la teva música: {what}.",
+  "removed": "He tret {what} de la teva música.",
+  "not_there": "Això no era a la teva música.",
+  "list": "La teva música és {what}.",
+  "list_none": "Encara no has triat res. Digues, per exemple: m'agrada el jazz.",
+  "and": "i",
+  "this_none": "No sé qui toca. Digues, per exemple: afegeix Manel a la meva música.",
+  "unknown": "No ho he entès. Digues, per exemple: m'agrada el jazz.",
+  "guess": "Poso {what}. Digues, per exemple: m'agrada el jazz, i ho recordaré."
+ }
+}

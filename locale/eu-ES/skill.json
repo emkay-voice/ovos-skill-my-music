@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Nire musika",
+  "description": "«Jarri musika» esanda, gustatzen zaizun musika entzungo da: zure estiloak eta artistak, eta bestela azkena entzundakoaren antzekoa.",
+  "examples": [
+    "jarri musika",
+    "jarri jazz pixka bat",
+    "jazza gustatzen zait",
+    "gehitu Ken Zazpi nire musikara",
+    "abesti hau gustatzen zait",
+    "zein da nire musika"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

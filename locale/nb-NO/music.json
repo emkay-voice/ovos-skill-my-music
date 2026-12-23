@@ -1,0 +1,88 @@
+{
+ "styles": {
+  "local": [
+   "norsk musikk"
+  ],
+  "jazz": [
+   "jazz",
+   "jazzmusikk"
+  ],
+  "rock": [
+   "rock",
+   "rockemusikk"
+  ],
+  "pop": [
+   "pop",
+   "popmusikk"
+  ],
+  "classical": [
+   "klassisk musikk",
+   "klassisk"
+  ],
+  "soul": [
+   "soul",
+   "soulmusikk"
+  ],
+  "blues": [
+   "blues",
+   "bluesmusikk"
+  ],
+  "country": [
+   "country",
+   "countrymusikk"
+  ],
+  "folk": [
+   "folkemusikk"
+  ],
+  "electronic": [
+   "elektronisk musikk",
+   "elektronisk"
+  ],
+  "hiphop": [
+   "hiphop",
+   "hip hop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "rolig musikk",
+   "stille musikk"
+  ]
+ },
+ "filler": [
+  "noe",
+  "litt",
+  "mer",
+  "musikk",
+  "god",
+  "bra"
+ ],
+ "music": [
+  "musikk",
+  "noe musikk",
+  "litt musikk",
+  "musikken min",
+  "min musikk",
+  "noe god musikk",
+  "en sang",
+  "noe"
+ ],
+ "say": {
+  "added": "Det husker jeg. {what} er en del av musikken din nå.",
+  "there": "{what} er allerede en del av musikken din.",
+  "removed": "{what} er ikke lenger en del av musikken din.",
+  "not_there": "Det var ikke en del av musikken din.",
+  "list": "Musikken din er {what}.",
+  "list_none": "Du har ikke valgt noe ennå. Si for eksempel: jeg liker jazz.",
+  "and": "og",
+  "this_none": "Jeg vet ikke hvem som spiller. Si for eksempel: legg Vamp til musikken min.",
+  "unknown": "Det forsto jeg ikke. Si for eksempel: jeg liker jazz.",
+  "guess": "Jeg tar litt {what}. Si for eksempel: jeg liker jazz, så husker jeg det."
+ }
+}

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-my-music"
+version = "0.1.0a1"
+description = "\"Play some music\" plays music you like - your styles and artists, and else more of what was played last. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "music", "ocp", "media-provider"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-plugin-manager>=2.8.0a1",
+    "ovos-bus-client>=0.0.8",
+    "ovos-config>=0.0.12",
+    "ovos-utils>=0.0.38",
+    "mediavocab>=1.3.0a3,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-my-music"
+Issues = "https://github.com/emkay-voice/ovos-skill-my-music/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-my-music.emkay-voice" = "ovos_skill_my_music:MyMusicSkill"
+
+# "play some music": what OCP asks (provider.py)
+[project.entry-points."opm.media.provider"]
+my-music = "ovos_skill_my_music:MyMusicProvider"
+
+[tool.setuptools]
+packages = ["ovos_skill_my_music"]
+
+[tool.setuptools.package-dir]
+ovos_skill_my_music = ""
+
+[tool.setuptools.package-data]
+ovos_skill_my_music = ["locale/**/*", "*.json", "*.png", "*.svg"]

@@ -1,0 +1,35 @@
+{"utterance": "entferne Queen aus meiner musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "nimm Queen von meiner musikliste", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "lösche Queen aus meiner musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "ich mag deutsche Musik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag deutschsprachige Musik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Jazz nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Jazzmusik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Rock nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Rockmusik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Pop nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Popmusik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag klassische Musik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "ich mag Klassik nicht", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "füge Queen zu meiner musik hinzu", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "setze Queen auf meine musikliste", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "meine lieblingsmusik ist Queen", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "ich mag musik von Queen", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "ich mag deutsche Musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag deutschsprachige Musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Jazz", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Jazzmusik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Rock", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Rockmusik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Pop", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Popmusik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag klassische Musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag Klassik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "ich mag dieses lied", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "ich mag diese musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "dieses lied ist gut", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "mehr von dieser art musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "was ist meine musik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "welche musik mag ich", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "was steht auf meiner musikliste", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "was ist meine lieblingsmusik", "lang": "de-DE", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}

@@ -1,0 +1,19 @@
+{
+ "mym.title": "Mi música",
+ "mym.intro": "Di «pon música» y suena lo que has elegido aquí: un estilo o un artista cada vez, mezclado. Si no has elegido nada, suena más de lo último que se puso. La música viene primero de tu propia carpeta de música y, si no, de donde suele venir tu música.",
+ "mym.chosen": "Has elegido",
+ "mym.chosen.none": "Nada todavía",
+ "mym.last": "Lo último que sonó",
+ "mym.last.none": "Nada todavía",
+ "mym.forget": "Olvidar lo último que sonó",
+ "mym.forget.done": "Olvidado.",
+ "mym.styles": "Estilos",
+ "mym.like": "Elegir",
+ "mym.drop": "Quitar",
+ "mym.artists": "Artistas",
+ "mym.artists.none": "Ninguno todavía",
+ "mym.add": "Añadir un artista",
+ "mym.artist": "Artista",
+ "mym.artist.hint": "Un nombre, por ejemplo Mecano. También puedes decir: añade Mecano a mi música.",
+ "mym.add.button": "Añadir"
+}

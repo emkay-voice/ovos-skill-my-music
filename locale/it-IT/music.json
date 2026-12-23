@@ -1,0 +1,89 @@
+{
+ "styles": {
+  "local": [
+   "musica italiana"
+  ],
+  "jazz": [
+   "jazz",
+   "musica jazz"
+  ],
+  "rock": [
+   "rock",
+   "musica rock"
+  ],
+  "pop": [
+   "pop",
+   "musica pop"
+  ],
+  "classical": [
+   "musica classica",
+   "classica"
+  ],
+  "soul": [
+   "soul",
+   "musica soul"
+  ],
+  "blues": [
+   "blues",
+   "musica blues"
+  ],
+  "country": [
+   "country",
+   "musica country"
+  ],
+  "folk": [
+   "musica folk",
+   "folk",
+   "musica popolare"
+  ],
+  "electronic": [
+   "musica elettronica",
+   "elettronica"
+  ],
+  "hiphop": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "musica tranquilla",
+   "musica rilassante"
+  ]
+ },
+ "filler": [
+  "un po di",
+  "della",
+  "del",
+  "più",
+  "musica",
+  "buona"
+ ],
+ "music": [
+  "musica",
+  "un po' di musica",
+  "della musica",
+  "la mia musica",
+  "buona musica",
+  "una canzone",
+  "qualcosa"
+ ],
+ "say": {
+  "added": "Me lo ricordo. Ho aggiunto {what} alla tua musica.",
+  "there": "C'è già nella tua musica: {what}.",
+  "removed": "Ho tolto {what} dalla tua musica.",
+  "not_there": "Non era nella tua musica.",
+  "list": "La tua musica è {what}.",
+  "list_none": "Non hai ancora scelto niente. Di', per esempio: mi piace il jazz.",
+  "and": "e",
+  "this_none": "Non so chi sta suonando. Di', per esempio: aggiungi Mina alla mia musica.",
+  "unknown": "Non ho capito. Di', per esempio: mi piace il jazz.",
+  "guess": "Metto {what}. Di', per esempio: mi piace il jazz, e me lo ricorderò."
+ }
+}

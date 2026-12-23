@@ -1,0 +1,19 @@
+{
+ "mym.title": "Min musik",
+ "mym.intro": "Siger du \"spil noget musik\", spiller den det, du har valgt her: en stilart eller en kunstner ad gangen, blandet. Har du ikke valgt noget, spiller den mere af det, der sidst blev spillet. Musikken kommer fra din egen musikmappe først og ellers derfra, hvor din musik plejer at komme fra.",
+ "mym.chosen": "Du har valgt",
+ "mym.chosen.none": "Ikke noget endnu",
+ "mym.last": "Sidst spillet",
+ "mym.last.none": "Ikke noget endnu",
+ "mym.forget": "Glem det sidst spillede",
+ "mym.forget.done": "Glemt.",
+ "mym.styles": "Stilarter",
+ "mym.like": "Vælg",
+ "mym.drop": "Fjern",
+ "mym.artists": "Kunstnere",
+ "mym.artists.none": "Ingen endnu",
+ "mym.add": "Tilføj en kunstner",
+ "mym.artist": "Kunstner",
+ "mym.artist.hint": "Et navn, fx Kim Larsen. Du kan også sige: tilføj Kim Larsen til min musik.",
+ "mym.add.button": "Tilføj"
+}

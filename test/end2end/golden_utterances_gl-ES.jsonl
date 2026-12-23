@@ -1,0 +1,35 @@
+{"utterance": "quita Queen da miña música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "quita Queen da miña lista de música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "borra Queen da miña música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "non me gusta o música galega", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o música en galego", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o jazz", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o música jazz", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o rock", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o música rock", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o pop", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o música pop", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o música clásica", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "non me gusta o clásica", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "engade Queen á miña música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "pon Queen na miña lista de música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "a miña música favorita é Queen", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "gústame a música de Queen", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "gústame o música galega", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o música en galego", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o jazz", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o música jazz", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o rock", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o música rock", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o pop", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o música pop", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o música clásica", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame o clásica", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "gústame esta canción", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "gústame esta música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "esta canción é boa", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "máis música deste tipo", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "cal é a miña música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "que música me gusta", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "que hai na miña lista de música", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "cal é a miña música favorita", "lang": "gl-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}

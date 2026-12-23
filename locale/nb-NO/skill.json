@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Min musikk",
+  "description": "«Spill litt musikk» spiller musikk du liker: stilene og artistene dine, og ellers mer av det du hørte sist.",
+  "examples": [
+    "spill litt musikk",
+    "spill litt jazz",
+    "jeg liker jazz",
+    "legg Vamp til musikken min",
+    "jeg liker denne sangen",
+    "hva er musikken min"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

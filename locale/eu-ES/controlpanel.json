@@ -1,0 +1,19 @@
+{
+ "mym.title": "Nire musika",
+ "mym.intro": "Esan «jarri musika» eta hemen aukeratutakoa entzungo da: estilo edo artista bat aldiko, nahasita. Ezer aukeratu ez baduzu, azkena jotakoaren antzekoa entzungo da. Musika zure musika karpetatik dator lehenik, eta bestela zure musika etorri ohi den lekutik.",
+ "mym.chosen": "Aukeratu duzu",
+ "mym.chosen.none": "Oraindik ezer ez",
+ "mym.last": "Azkena jotakoa",
+ "mym.last.none": "Oraindik ezer ez",
+ "mym.forget": "Ahaztu azkena jotakoa",
+ "mym.forget.done": "Ahaztuta.",
+ "mym.styles": "Estiloak",
+ "mym.like": "Aukeratu",
+ "mym.drop": "Kendu",
+ "mym.artists": "Artistak",
+ "mym.artists.none": "Oraindik bat ere ez",
+ "mym.add": "Gehitu artista bat",
+ "mym.artist": "Artista",
+ "mym.artist.hint": "Izen bat, adibidez Ken Zazpi. Hau ere esan dezakezu: gehitu Ken Zazpi nire musikara.",
+ "mym.add.button": "Gehitu"
+}

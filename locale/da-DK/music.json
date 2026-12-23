@@ -1,0 +1,91 @@
+{
+ "styles": {
+  "local": [
+   "dansk musik"
+  ],
+  "jazz": [
+   "jazz",
+   "jazzmusik"
+  ],
+  "rock": [
+   "rock",
+   "rockmusik"
+  ],
+  "pop": [
+   "pop",
+   "popmusik"
+  ],
+  "classical": [
+   "klassisk musik",
+   "klassisk"
+  ],
+  "soul": [
+   "soul",
+   "soulmusik"
+  ],
+  "blues": [
+   "blues",
+   "bluesmusik"
+  ],
+  "country": [
+   "country",
+   "countrymusik"
+  ],
+  "folk": [
+   "folkemusik"
+  ],
+  "electronic": [
+   "elektronisk musik",
+   "elektronisk"
+  ],
+  "hiphop": [
+   "hiphop",
+   "hip hop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal",
+   "heavy"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "rolig musik",
+   "stille musik"
+  ]
+ },
+ "filler": [
+  "noget",
+  "lidt",
+  "en gang",
+  "mere",
+  "musik",
+  "god",
+  "godt"
+ ],
+ "music": [
+  "musik",
+  "noget musik",
+  "lidt musik",
+  "min musik",
+  "noget godt musik",
+  "noget god musik",
+  "noget af min musik",
+  "en sang",
+  "noget"
+ ],
+ "say": {
+  "added": "Det husker jeg. {what} er en del af din musik nu.",
+  "there": "{what} er allerede en del af din musik.",
+  "removed": "{what} er ikke en del af din musik mere.",
+  "not_there": "Det var ikke en del af din musik.",
+  "list": "Din musik er {what}.",
+  "list_none": "Du har ikke valgt noget endnu. Sig for eksempel: jeg kan godt lide jazz.",
+  "and": "og",
+  "this_none": "Jeg ved ikke, hvem der spiller. Sig for eksempel: tilføj Kim Larsen til min musik.",
+  "unknown": "Det forstod jeg ikke. Sig for eksempel: jeg kan godt lide jazz.",
+  "guess": "Jeg tager noget {what}. Sig for eksempel: jeg kan godt lide jazz, så husker jeg det."
+ }
+}

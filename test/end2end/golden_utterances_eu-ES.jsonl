@@ -1,0 +1,35 @@
+{"utterance": "kendu Queen nire musikatik", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "kendu Queen nire musika zerrendatik", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "ezabatu Queen nire musikatik", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "euskal musika ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "euskarazko musika ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jazz musika ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jazza ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jazz ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "rock musika ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "rocka ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "rock ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "pop musika ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "popa ez zait gustatzen", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "gehitu Queen nire musikara", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "jarri Queen nire musika zerrendan", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "nire musika gogokoena Queen da", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "Queen taldearen musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "euskal musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "euskarazko musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jazz musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jazza gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jazz gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "rock musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "rocka gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "rock gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "pop musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "popa gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "abesti hau gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "musika hau gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "abesti hau ona da", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "horrelako musika gehiago", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "zein da nire musika", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "zer musika gustatzen zait", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "zer dago nire musika zerrendan", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "zein da nire musika gogokoena", "lang": "eu-ES", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}

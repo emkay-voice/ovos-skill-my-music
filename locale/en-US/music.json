@@ -1,0 +1,87 @@
+{
+ "styles": {
+  "jazz": [
+   "jazz",
+   "jazz music"
+  ],
+  "rock": [
+   "rock",
+   "rock music"
+  ],
+  "pop": [
+   "pop",
+   "pop music"
+  ],
+  "classical": [
+   "classical music",
+   "classical"
+  ],
+  "soul": [
+   "soul",
+   "soul music"
+  ],
+  "blues": [
+   "blues",
+   "the blues",
+   "blues music"
+  ],
+  "country": [
+   "country",
+   "country music"
+  ],
+  "folk": [
+   "folk music",
+   "folk"
+  ],
+  "electronic": [
+   "electronic music",
+   "electronic",
+   "electronica"
+  ],
+  "hiphop": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "calm music",
+   "quiet music"
+  ]
+ },
+ "filler": [
+  "some",
+  "a bit of",
+  "a little",
+  "more",
+  "music",
+  "good"
+ ],
+ "music": [
+  "music",
+  "some music",
+  "my music",
+  "some good music",
+  "some of my music",
+  "a song",
+  "something"
+ ],
+ "say": {
+  "added": "I'll remember that. {what} is part of your music now.",
+  "there": "{what} is already part of your music.",
+  "removed": "{what} is no longer part of your music.",
+  "not_there": "That wasn't part of your music.",
+  "list": "Your music is {what}.",
+  "list_none": "You haven't chosen anything yet. Say, for example: I like jazz.",
+  "and": "and",
+  "this_none": "I don't know who is playing. Say, for example: add Queen to my music.",
+  "unknown": "I didn't get that. Say, for example: I like jazz.",
+  "guess": "I'll take some {what}. Say, for example, I like jazz, and I'll remember it."
+ }
+}

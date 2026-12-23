@@ -1,0 +1,37 @@
+{"utterance": "fjern Queen fra min musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "tag Queen af min musikliste", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "slet Queen fra min musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide dansk musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide jazz", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide jazzmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide rock", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide rockmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide pop", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide popmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide klassisk musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide klassisk", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "jeg kan ikke lide soul", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "dislike_style.intent", "machine_generated": true}
+{"utterance": "tilføj Queen til min musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "føj Queen til min musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "sæt Queen på min musikliste", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "min yndlingsmusik er Queen", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide musik af Queen", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide musik med Queen", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide dansk musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide jazz", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide jazzmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide rock", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide rockmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide pop", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide popmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide klassisk musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide klassisk", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide soul", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_style.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide den her sang", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "jeg kan godt lide den her musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "den her sang er god", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "mere af den her slags musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "like_this.intent", "machine_generated": true}
+{"utterance": "hvad er min musik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "hvilken musik kan jeg lide", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "hvad er der på min musikliste", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}
+{"utterance": "hvad er min yndlingsmusik", "lang": "da-DK", "skill_id": "ovos-skill-my-music.emkay-voice", "intent_label": "what.intent", "machine_generated": true}

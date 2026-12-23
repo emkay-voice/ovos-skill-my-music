@@ -1,0 +1,19 @@
+{
+ "mym.title": "Minha música",
+ "mym.intro": "Diga \"toque música\" e toca o que você escolheu aqui: um estilo ou artista por vez, misturado. Sem nada escolhido, toca mais do que tocou por último. A música vem primeiro da sua própria pasta de música e, se não, de onde a sua música costuma vir.",
+ "mym.chosen": "Você escolheu",
+ "mym.chosen.none": "Nada ainda",
+ "mym.last": "Tocou por último",
+ "mym.last.none": "Nada ainda",
+ "mym.forget": "Esquecer o que tocou por último",
+ "mym.forget.done": "Esquecido.",
+ "mym.styles": "Estilos",
+ "mym.like": "Escolher",
+ "mym.drop": "Remover",
+ "mym.artists": "Artistas",
+ "mym.artists.none": "Nenhum ainda",
+ "mym.add": "Adicionar um artista",
+ "mym.artist": "Artista",
+ "mym.artist.hint": "Um nome, por exemplo Djavan. Você também pode dizer: adicione Djavan à minha música.",
+ "mym.add.button": "Adicionar"
+}

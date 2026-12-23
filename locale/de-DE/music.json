@@ -1,0 +1,88 @@
+{
+ "styles": {
+  "local": [
+   "deutsche Musik",
+   "deutschsprachige Musik"
+  ],
+  "jazz": [
+   "Jazz",
+   "Jazzmusik"
+  ],
+  "rock": [
+   "Rock",
+   "Rockmusik"
+  ],
+  "pop": [
+   "Pop",
+   "Popmusik"
+  ],
+  "classical": [
+   "klassische Musik",
+   "Klassik"
+  ],
+  "soul": [
+   "Soul",
+   "Soulmusik"
+  ],
+  "blues": [
+   "Blues",
+   "Bluesmusik"
+  ],
+  "country": [
+   "Country",
+   "Countrymusik"
+  ],
+  "folk": [
+   "Volksmusik",
+   "Folk"
+  ],
+  "electronic": [
+   "elektronische Musik",
+   "Elektro"
+  ],
+  "hiphop": [
+   "Hip-Hop",
+   "Rap"
+  ],
+  "metal": [
+   "Heavy Metal",
+   "Metal"
+  ],
+  "reggae": [
+   "Reggae"
+  ],
+  "calm": [
+   "ruhige Musik",
+   "leise Musik"
+  ]
+ },
+ "filler": [
+  "etwas",
+  "ein bisschen",
+  "ein wenig",
+  "mehr",
+  "musik",
+  "gute"
+ ],
+ "music": [
+  "musik",
+  "etwas musik",
+  "ein bisschen musik",
+  "meine musik",
+  "gute musik",
+  "ein lied",
+  "etwas"
+ ],
+ "say": {
+  "added": "Das merke ich mir. {what} gehört jetzt zu deiner Musik.",
+  "there": "{what} gehört schon zu deiner Musik.",
+  "removed": "{what} gehört nicht mehr zu deiner Musik.",
+  "not_there": "Das gehörte nicht zu deiner Musik.",
+  "list": "Deine Musik ist {what}.",
+  "list_none": "Du hast noch nichts ausgewählt. Sag zum Beispiel: Ich mag Jazz.",
+  "and": "und",
+  "this_none": "Ich weiß nicht, wer da spielt. Sag zum Beispiel: Füge Nena zu meiner Musik hinzu.",
+  "unknown": "Das habe ich nicht verstanden. Sag zum Beispiel: Ich mag Jazz.",
+  "guess": "Ich nehme {what}. Sag zum Beispiel: Ich mag Jazz, dann merke ich es mir."
+ }
+}

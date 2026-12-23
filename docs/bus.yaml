@@ -1,0 +1,76 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.my_music.guessed:
+    when: "some music" was asked for with nothing known, so a style was taken; the skill then says how to choose
+    data: '{style, lang}'
+  ovos.my_music.status.response:
+    when: the control panel asked what is chosen
+    data: '{chosen, last}'
+  ovos.my_music.styles.response:
+    when: the control panel asked for the styles
+    data: '{styles: [{id, name, who, on, off}]}'
+  ovos.my_music.artists.response:
+    when: the control panel asked for the artists chosen
+    data: '{artists: [{id, name}]}'
+  ovos.my_music.form.response:
+    when: the control panel opened the box for an artist
+    data: '{artist}'
+  ovos.my_music.add.response:
+    when: a style or an artist was added
+    data: '{ok}'
+  ovos.my_music.remove.response:
+    when: a style or an artist was removed
+    data: '{ok}'
+  ovos.my_music.forget.response:
+    when: what was played last has been forgotten
+    data: '{ok}'
+
+listens:
+  ovos.common_play.play:
+    does: remembers the artist of a song that is played – "some music" goes on from there when nothing is chosen
+    data:
+      media: "the OCP result being played: title, artist, media_type, length"
+  ovos.common_play.status.response:
+    does: the same, from a player that went on to the next song by itself and says which (Emkay's)
+    data:
+      media: "the song it went on to"
+  ovos.my_music.guessed:
+    does: says what was taken and how to choose, at most once in 20 hours
+    data:
+      style: the style's id
+    group: status
+  ovos.my_music.status:
+    does: answers what is chosen, and the artist played last
+    reply: '{chosen, last}'
+    group: read
+  ovos.my_music.styles:
+    does: answers the styles, which are chosen, and some of their artists
+    reply: '{styles}'
+    group: read
+  ovos.my_music.artists:
+    does: answers the artists chosen
+    reply: '{artists}'
+    group: read
+  ovos.my_music.form:
+    does: answers the empty box for an artist
+    reply: '{artist}'
+    group: read
+  ovos.my_music.add:
+    does: adds a style or an artist
+    data:
+      id: a style's id
+      artist: an artist's name
+    reply: '{ok}'
+    group: control
+  ovos.my_music.remove:
+    does: removes a style or an artist
+    data:
+      id: a style's id, or the artist's name
+    reply: '{ok}'
+    group: control
+  ovos.my_music.forget:
+    does: forgets what was played last
+    reply: '{ok}'
+    group: control

@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Min musik",
+  "description": "»Spil noget musik« spiller musik, du kan lide: dine stilarter og kunstnere, og ellers mere af det, du hørte sidst.",
+  "examples": [
+    "spil noget musik",
+    "spil noget jazz",
+    "jeg kan godt lide jazz",
+    "tilføj Kim Larsen til min musik",
+    "jeg kan godt lide den her sang",
+    "hvad er min musik"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

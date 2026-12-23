@@ -1,0 +1,19 @@
+{
+ "mym.title": "La meva música",
+ "mym.intro": "Digues «posa música» i sona el que has triat aquí: un estil o un artista cada vegada, barrejat. Si no has triat res, sona més del que va sonar l'última vegada. La música ve primer de la teva pròpia carpeta de música i, si no, d'on sol venir la teva música.",
+ "mym.chosen": "Has triat",
+ "mym.chosen.none": "Encara res",
+ "mym.last": "L'últim que ha sonat",
+ "mym.last.none": "Encara res",
+ "mym.forget": "Oblida l'últim que ha sonat",
+ "mym.forget.done": "Oblidat.",
+ "mym.styles": "Estils",
+ "mym.like": "Tria",
+ "mym.drop": "Treu",
+ "mym.artists": "Artistes",
+ "mym.artists.none": "Encara cap",
+ "mym.add": "Afegeix un artista",
+ "mym.artist": "Artista",
+ "mym.artist.hint": "Un nom, per exemple Manel. També pots dir: afegeix Manel a la meva música.",
+ "mym.add.button": "Afegeix"
+}

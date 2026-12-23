@@ -1,0 +1,19 @@
+{
+ "mym.title": "Mijn muziek",
+ "mym.intro": "Zeg je \"speel wat muziek\", dan speelt hij wat je hier hebt gekozen: één stijl of artiest per keer, door elkaar. Heb je niets gekozen, dan speelt hij meer van wat het laatst werd gespeeld. De muziek komt eerst uit je eigen muziekmap en anders van waar je muziek meestal vandaan komt.",
+ "mym.chosen": "Je hebt gekozen",
+ "mym.chosen.none": "Nog niets",
+ "mym.last": "Laatst gespeeld",
+ "mym.last.none": "Nog niets",
+ "mym.forget": "Vergeet wat het laatst is gespeeld",
+ "mym.forget.done": "Vergeten.",
+ "mym.styles": "Stijlen",
+ "mym.like": "Kiezen",
+ "mym.drop": "Verwijderen",
+ "mym.artists": "Artiesten",
+ "mym.artists.none": "Nog geen",
+ "mym.add": "Een artiest toevoegen",
+ "mym.artist": "Artiest",
+ "mym.artist.hint": "Een naam, bijvoorbeeld Doe Maar. Je kunt ook zeggen: voeg Doe Maar toe aan mijn muziek.",
+ "mym.add.button": "Toevoegen"
+}

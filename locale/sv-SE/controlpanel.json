@@ -1,0 +1,19 @@
+{
+ "mym.title": "Min musik",
+ "mym.intro": "Säger du \"spela lite musik\" spelas det du har valt här: en stil eller artist i taget, blandat. Har du inte valt något spelas mer av det som spelades senast. Musiken kommer först från din egen musikmapp och annars därifrån din musik brukar komma.",
+ "mym.chosen": "Du har valt",
+ "mym.chosen.none": "Inget än",
+ "mym.last": "Spelades senast",
+ "mym.last.none": "Inget än",
+ "mym.forget": "Glöm det som spelades senast",
+ "mym.forget.done": "Glömt.",
+ "mym.styles": "Stilar",
+ "mym.like": "Välj",
+ "mym.drop": "Ta bort",
+ "mym.artists": "Artister",
+ "mym.artists.none": "Inga än",
+ "mym.add": "Lägg till en artist",
+ "mym.artist": "Artist",
+ "mym.artist.hint": "Ett namn, till exempel Kent. Du kan också säga: lägg till Kent i min musik.",
+ "mym.add.button": "Lägg till"
+}

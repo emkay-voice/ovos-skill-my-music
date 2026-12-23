@@ -1,0 +1,19 @@
+{
+ "mym.title": "My music",
+ "mym.intro": "Say \"play some music\" and it plays what you have chosen here: one style or artist at a time, mixed. With nothing chosen it plays more of what was played last. The music comes from your own music folder first, and else from wherever your music usually comes from.",
+ "mym.chosen": "You have chosen",
+ "mym.chosen.none": "Nothing yet",
+ "mym.last": "Played last",
+ "mym.last.none": "Nothing yet",
+ "mym.forget": "Forget what was played last",
+ "mym.forget.done": "Forgotten.",
+ "mym.styles": "Styles",
+ "mym.like": "Choose",
+ "mym.drop": "Remove",
+ "mym.artists": "Artists",
+ "mym.artists.none": "None yet",
+ "mym.add": "Add an artist",
+ "mym.artist": "Artist",
+ "mym.artist.hint": "A name, such as Queen. You can also say: add Queen to my music.",
+ "mym.add.button": "Add"
+}

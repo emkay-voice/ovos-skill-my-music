@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Meine Musik",
+  "description": "„Spiel etwas Musik“ spielt Musik, die du magst: deine Stile und Künstler, und sonst mehr von dem, was du zuletzt gehört hast.",
+  "examples": [
+    "spiel etwas Musik",
+    "spiel etwas Jazz",
+    "ich mag Jazz",
+    "füge Nena zu meiner Musik hinzu",
+    "ich mag dieses Lied",
+    "was ist meine Musik"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

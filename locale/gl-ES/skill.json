@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A miña música",
+  "description": "«Pon música» pon a música que che gusta: os teus estilos e artistas e, se non, máis do último que escoitaches.",
+  "examples": [
+    "pon música",
+    "pon algo de jazz",
+    "gústame o jazz",
+    "engade Baiuca á miña música",
+    "gústame esta canción",
+    "cal é a miña música"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

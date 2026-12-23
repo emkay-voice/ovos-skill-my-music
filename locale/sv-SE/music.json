@@ -1,0 +1,88 @@
+{
+ "styles": {
+  "local": [
+   "svensk musik"
+  ],
+  "jazz": [
+   "jazz",
+   "jazzmusik"
+  ],
+  "rock": [
+   "rock",
+   "rockmusik"
+  ],
+  "pop": [
+   "pop",
+   "popmusik"
+  ],
+  "classical": [
+   "klassisk musik",
+   "klassiskt"
+  ],
+  "soul": [
+   "soul",
+   "soulmusik"
+  ],
+  "blues": [
+   "blues",
+   "bluesmusik"
+  ],
+  "country": [
+   "country",
+   "countrymusik"
+  ],
+  "folk": [
+   "folkmusik"
+  ],
+  "electronic": [
+   "elektronisk musik",
+   "elektroniskt"
+  ],
+  "hiphop": [
+   "hiphop",
+   "hip hop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal",
+   "hårdrock"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "lugn musik",
+   "stilla musik"
+  ]
+ },
+ "filler": [
+  "lite",
+  "någon",
+  "något",
+  "mer",
+  "musik",
+  "bra"
+ ],
+ "music": [
+  "musik",
+  "lite musik",
+  "någon musik",
+  "min musik",
+  "lite bra musik",
+  "en låt",
+  "något"
+ ],
+ "say": {
+  "added": "Det kommer jag ihåg. {what} är en del av din musik nu.",
+  "there": "{what} är redan en del av din musik.",
+  "removed": "{what} är inte längre en del av din musik.",
+  "not_there": "Det var inte en del av din musik.",
+  "list": "Din musik är {what}.",
+  "list_none": "Du har inte valt något än. Säg till exempel: jag gillar jazz.",
+  "and": "och",
+  "this_none": "Jag vet inte vem som spelar. Säg till exempel: lägg till Kent i min musik.",
+  "unknown": "Det förstod jag inte. Säg till exempel: jag gillar jazz.",
+  "guess": "Jag tar lite {what}. Säg till exempel: jag gillar jazz, så kommer jag ihåg det."
+ }
+}

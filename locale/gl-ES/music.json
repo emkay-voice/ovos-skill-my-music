@@ -1,0 +1,89 @@
+{
+ "styles": {
+  "local": [
+   "música galega",
+   "música en galego"
+  ],
+  "jazz": [
+   "jazz",
+   "música jazz"
+  ],
+  "rock": [
+   "rock",
+   "música rock"
+  ],
+  "pop": [
+   "pop",
+   "música pop"
+  ],
+  "classical": [
+   "música clásica",
+   "clásica"
+  ],
+  "soul": [
+   "soul",
+   "música soul"
+  ],
+  "blues": [
+   "blues",
+   "música blues"
+  ],
+  "country": [
+   "country",
+   "música country"
+  ],
+  "folk": [
+   "música folk",
+   "folk",
+   "música tradicional"
+  ],
+  "electronic": [
+   "música electrónica",
+   "electrónica"
+  ],
+  "hiphop": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "música tranquila",
+   "música relaxante"
+  ]
+ },
+ "filler": [
+  "algo de",
+  "un pouco de",
+  "máis",
+  "música",
+  "boa"
+ ],
+ "music": [
+  "música",
+  "algo de música",
+  "un pouco de música",
+  "a miña música",
+  "boa música",
+  "unha canción",
+  "algo"
+ ],
+ "say": {
+  "added": "Lembrareino. Engadín {what} á túa música.",
+  "there": "Xa está na túa música: {what}.",
+  "removed": "Quitei {what} da túa música.",
+  "not_there": "Iso non estaba na túa música.",
+  "list": "A túa música é {what}.",
+  "list_none": "Aínda non escolliches nada. Di, por exemplo: gústame o jazz.",
+  "and": "e",
+  "this_none": "Non sei quen toca. Di, por exemplo: engade Baiuca á miña música.",
+  "unknown": "Non o entendín. Di, por exemplo: gústame o jazz.",
+  "guess": "Poño {what}. Di, por exemplo: gústame o jazz, e lembrareino."
+ }
+}

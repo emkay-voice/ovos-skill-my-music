@@ -1,0 +1,105 @@
+{
+ "styles": {
+  "local": [
+   "chanson française",
+   "musique française",
+   "de la chanson française"
+  ],
+  "jazz": [
+   "jazz",
+   "le jazz",
+   "du jazz"
+  ],
+  "rock": [
+   "rock",
+   "le rock",
+   "du rock"
+  ],
+  "pop": [
+   "pop",
+   "la pop",
+   "de la pop"
+  ],
+  "classical": [
+   "musique classique",
+   "classique",
+   "la musique classique",
+   "de la musique classique"
+  ],
+  "soul": [
+   "soul",
+   "la soul",
+   "de la soul"
+  ],
+  "blues": [
+   "blues",
+   "le blues",
+   "du blues"
+  ],
+  "country": [
+   "country",
+   "la country",
+   "de la country"
+  ],
+  "folk": [
+   "musique folk",
+   "folk",
+   "de la musique folk"
+  ],
+  "electronic": [
+   "musique électronique",
+   "électro",
+   "de la musique électronique"
+  ],
+  "hiphop": [
+   "hip hop",
+   "rap",
+   "le rap",
+   "du hip-hop"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal",
+   "le metal",
+   "du heavy metal"
+  ],
+  "reggae": [
+   "reggae",
+   "le reggae",
+   "du reggae"
+  ],
+  "calm": [
+   "musique calme",
+   "de la musique calme"
+  ]
+ },
+ "filler": [
+  "un peu de",
+  "de la",
+  "du",
+  "plus de",
+  "musique",
+  "bonne"
+ ],
+ "music": [
+  "musique",
+  "de la musique",
+  "un peu de musique",
+  "ma musique",
+  "de la bonne musique",
+  "une chanson",
+  "quelque chose"
+ ],
+ "say": {
+  "added": "Je m'en souviendrai. C'est dans ta musique : {what}.",
+  "there": "C'est déjà dans ta musique : {what}.",
+  "removed": "Ce n'est plus dans ta musique : {what}.",
+  "not_there": "Ce n'était pas dans ta musique.",
+  "list": "Voici ta musique : {what}.",
+  "list_none": "Tu n'as encore rien choisi. Dis par exemple : j'aime le jazz.",
+  "and": "et",
+  "this_none": "Je ne sais pas qui joue. Dis par exemple : ajoute Stromae à ma musique.",
+  "unknown": "Je n'ai pas compris. Dis par exemple : j'aime le jazz.",
+  "guess": "Je mets {what}. Dis par exemple : j'aime le jazz, et je m'en souviendrai."
+ }
+}

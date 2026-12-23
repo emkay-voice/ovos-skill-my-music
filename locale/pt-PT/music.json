@@ -1,0 +1,88 @@
+{
+ "styles": {
+  "local": [
+   "música portuguesa"
+  ],
+  "jazz": [
+   "jazz",
+   "música jazz"
+  ],
+  "rock": [
+   "rock",
+   "música rock"
+  ],
+  "pop": [
+   "pop",
+   "música pop"
+  ],
+  "classical": [
+   "música clássica",
+   "clássica"
+  ],
+  "soul": [
+   "soul",
+   "música soul"
+  ],
+  "blues": [
+   "blues",
+   "música blues"
+  ],
+  "country": [
+   "country",
+   "música country"
+  ],
+  "folk": [
+   "música folk",
+   "folk",
+   "música tradicional"
+  ],
+  "electronic": [
+   "música eletrónica",
+   "eletrónica"
+  ],
+  "hiphop": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "música calma",
+   "música tranquila"
+  ]
+ },
+ "filler": [
+  "um pouco de",
+  "alguma",
+  "mais",
+  "música",
+  "boa"
+ ],
+ "music": [
+  "música",
+  "uma música",
+  "um pouco de música",
+  "a minha música",
+  "alguma música",
+  "boa música",
+  "alguma coisa"
+ ],
+ "say": {
+  "added": "Vou lembrar-me disso. Juntei {what} à tua música.",
+  "there": "Já está na tua música: {what}.",
+  "removed": "Tirei {what} da tua música.",
+  "not_there": "Isso não estava na tua música.",
+  "list": "A tua música é {what}.",
+  "list_none": "Ainda não escolheste nada. Diz, por exemplo: gosto de jazz.",
+  "and": "e",
+  "this_none": "Não sei quem está a tocar. Diz, por exemplo: adiciona Mariza à minha música.",
+  "unknown": "Não percebi. Diz, por exemplo: gosto de jazz.",
+  "guess": "Vou pôr {what}. Diz, por exemplo: gosto de jazz, e eu lembro-me."
+ }
+}

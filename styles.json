@@ -1,0 +1,267 @@
+{
+ "styles": {
+  "jazz": [
+   "Miles Davis",
+   "Ella Fitzgerald",
+   "Louis Armstrong",
+   "Billie Holiday",
+   "Dave Brubeck",
+   "Chet Baker",
+   "Duke Ellington",
+   "John Coltrane"
+  ],
+  "rock": [
+   "Queen",
+   "The Rolling Stones",
+   "Bruce Springsteen",
+   "U2",
+   "Fleetwood Mac",
+   "The Beatles",
+   "David Bowie",
+   "Dire Straits"
+  ],
+  "pop": [
+   "ABBA",
+   "Michael Jackson",
+   "Madonna",
+   "Adele",
+   "Elton John",
+   "Whitney Houston",
+   "a-ha",
+   "Ed Sheeran"
+  ],
+  "classical": [
+   "Mozart Eine kleine Nachtmusik",
+   "Beethoven Moonlight Sonata",
+   "Bach Cello Suite",
+   "Chopin Nocturne",
+   "Vivaldi Four Seasons",
+   "Tchaikovsky Swan Lake",
+   "Grieg Peer Gynt",
+   "Debussy Clair de Lune"
+  ],
+  "soul": [
+   "Aretha Franklin",
+   "Otis Redding",
+   "Marvin Gaye",
+   "Stevie Wonder",
+   "Al Green",
+   "Bill Withers",
+   "Sam Cooke",
+   "The Supremes"
+  ],
+  "blues": [
+   "B.B. King",
+   "Muddy Waters",
+   "Etta James",
+   "Howlin' Wolf",
+   "John Lee Hooker",
+   "Bessie Smith",
+   "Robert Johnson",
+   "Buddy Guy"
+  ],
+  "country": [
+   "Johnny Cash",
+   "Dolly Parton",
+   "Willie Nelson",
+   "Emmylou Harris",
+   "Shania Twain",
+   "Kenny Rogers",
+   "Patsy Cline",
+   "John Denver"
+  ],
+  "folk": [
+   "Bob Dylan",
+   "Joan Baez",
+   "Simon & Garfunkel",
+   "Joni Mitchell",
+   "The Dubliners",
+   "Leonard Cohen",
+   "Tracy Chapman",
+   "Cat Stevens"
+  ],
+  "electronic": [
+   "Kraftwerk",
+   "Daft Punk",
+   "Jean-Michel Jarre",
+   "Moby",
+   "The Chemical Brothers",
+   "Röyksopp",
+   "Faithless",
+   "Underworld"
+  ],
+  "hiphop": [
+   "Run-D.M.C.",
+   "De La Soul",
+   "A Tribe Called Quest",
+   "Salt-N-Pepa",
+   "Beastie Boys",
+   "Arrested Development",
+   "Queen Latifah",
+   "DJ Jazzy Jeff"
+  ],
+  "metal": [
+   "Metallica",
+   "Iron Maiden",
+   "Black Sabbath",
+   "Judas Priest",
+   "Motörhead",
+   "AC/DC",
+   "Nightwish",
+   "Megadeth"
+  ],
+  "reggae": [
+   "Bob Marley",
+   "Jimmy Cliff",
+   "Toots and the Maytals",
+   "Peter Tosh",
+   "UB40",
+   "Burning Spear",
+   "Desmond Dekker",
+   "Inner Circle"
+  ],
+  "calm": [
+   "Ludovico Einaudi",
+   "Enya",
+   "Erik Satie",
+   "Norah Jones",
+   "Max Richter",
+   "Ólafur Arnalds",
+   "Yiruma",
+   "Brian Eno"
+  ]
+ },
+ "local": {
+  "da-DK": [
+   "Kim Larsen",
+   "Gasolin'",
+   "Shu-bi-dua",
+   "TV-2",
+   "Anne Linnet",
+   "Thomas Helmig",
+   "Lis Sørensen",
+   "Sanne Salomonsen",
+   "Nephew"
+  ],
+  "nb-NO": [
+   "DumDum Boys",
+   "deLillos",
+   "Jan Eggum",
+   "Kaizers Orchestra",
+   "Bjørn Eidsvåg",
+   "Sissel Kyrkjebø",
+   "Karpe",
+   "a-ha"
+  ],
+  "sv-SE": [
+   "Lars Winnerbäck",
+   "Håkan Hellström",
+   "Gyllene Tider",
+   "Ted Gärdestad",
+   "Cornelis Vreeswijk",
+   "Veronica Maggio",
+   "Lisa Nilsson",
+   "Roxette"
+  ],
+  "de-DE": [
+   "Herbert Grönemeyer",
+   "Die Toten Hosen",
+   "Nena",
+   "Udo Lindenberg",
+   "Die Ärzte",
+   "Peter Fox",
+   "Wir sind Helden",
+   "Silbermond"
+  ],
+  "nl-NL": [
+   "André Hazes",
+   "Doe Maar",
+   "BLØF",
+   "Boudewijn de Groot",
+   "Acda en de Munnik",
+   "De Dijk",
+   "Golden Earring",
+   "Racoon"
+  ],
+  "fr-FR": [
+   "Édith Piaf",
+   "Jacques Brel",
+   "Serge Gainsbourg",
+   "Charles Aznavour",
+   "Françoise Hardy",
+   "Indochine",
+   "Téléphone",
+   "Stromae"
+  ],
+  "es-ES": [
+   "Joaquín Sabina",
+   "Mecano",
+   "Rosalía",
+   "Alejandro Sanz",
+   "Héroes del Silencio",
+   "Joan Manuel Serrat",
+   "Amaral",
+   "Estopa"
+  ],
+  "it-IT": [
+   "Lucio Dalla",
+   "Fabrizio De André",
+   "Gianna Nannini",
+   "Lucio Battisti",
+   "Laura Pausini",
+   "Eros Ramazzotti",
+   "Vasco Rossi",
+   "Franco Battiato"
+  ],
+  "pt-BR": [
+   "Caetano Veloso",
+   "Gilberto Gil",
+   "Elis Regina",
+   "Legião Urbana",
+   "Marisa Monte",
+   "Tim Maia",
+   "Jorge Ben Jor",
+   "Djavan"
+  ],
+  "pt-PT": [
+   "Amália Rodrigues",
+   "Rui Veloso",
+   "Xutos & Pontapés",
+   "Mariza",
+   "António Variações",
+   "Ornatos Violeta",
+   "Dulce Pontes",
+   "Zeca Afonso"
+  ],
+  "ca-ES": [
+   "Lluís Llach",
+   "Els Pets",
+   "Sopa de Cabra",
+   "Manel",
+   "Txarango",
+   "Joan Manuel Serrat",
+   "Els Amics de les Arts",
+   "Antònia Font"
+  ],
+  "eu-ES": [
+   "Berri Txarrak",
+   "Mikel Laboa",
+   "Benito Lertxundi",
+   "Ken Zazpi",
+   "Gatibu",
+   "Huntza",
+   "Oskorri",
+   "Zea Mays"
+  ],
+  "gl-ES": [
+   "Luar na Lubre",
+   "Milladoiro",
+   "Carlos Núñez",
+   "Siniestro Total",
+   "Os Resentidos",
+   "Baiuca",
+   "Tanxugueiras",
+   "Xabier Díaz"
+  ]
+ }
+}

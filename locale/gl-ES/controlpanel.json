@@ -1,0 +1,19 @@
+{
+ "mym.title": "A miña música",
+ "mym.intro": "Di «pon música» e soa o que escolliches aquí: un estilo ou un artista cada vez, mesturado. Se non escolliches nada, soa máis do último que se puxo. A música vén primeiro do teu propio cartafol de música e, se non, de onde adoita vir a túa música.",
+ "mym.chosen": "Escolliches",
+ "mym.chosen.none": "Aínda nada",
+ "mym.last": "O último que soou",
+ "mym.last.none": "Aínda nada",
+ "mym.forget": "Esquecer o último que soou",
+ "mym.forget.done": "Esquecido.",
+ "mym.styles": "Estilos",
+ "mym.like": "Escoller",
+ "mym.drop": "Quitar",
+ "mym.artists": "Artistas",
+ "mym.artists.none": "Aínda ningún",
+ "mym.add": "Engadir un artista",
+ "mym.artist": "Artista",
+ "mym.artist.hint": "Un nome, por exemplo Baiuca. Tamén podes dicir: engade Baiuca á miña música.",
+ "mym.add.button": "Engadir"
+}

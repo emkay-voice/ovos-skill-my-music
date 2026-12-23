@@ -1,0 +1,19 @@
+{
+ "mym.title": "Ma musique",
+ "mym.intro": "Dis « mets de la musique » et tu entends ce que tu as choisi ici : un style ou un artiste à la fois, mélangé. Sans choix, c'est la suite de ce qui a été joué en dernier. La musique vient d'abord de ton propre dossier de musique, et sinon de là où vient ta musique d'habitude.",
+ "mym.chosen": "Tu as choisi",
+ "mym.chosen.none": "Rien pour l'instant",
+ "mym.last": "Joué en dernier",
+ "mym.last.none": "Rien pour l'instant",
+ "mym.forget": "Oublier ce qui a été joué en dernier",
+ "mym.forget.done": "Oublié.",
+ "mym.styles": "Styles",
+ "mym.like": "Choisir",
+ "mym.drop": "Retirer",
+ "mym.artists": "Artistes",
+ "mym.artists.none": "Aucun pour l'instant",
+ "mym.add": "Ajouter un artiste",
+ "mym.artist": "Artiste",
+ "mym.artist.hint": "Un nom, par exemple Stromae. Tu peux aussi dire : ajoute Stromae à ma musique.",
+ "mym.add.button": "Ajouter"
+}

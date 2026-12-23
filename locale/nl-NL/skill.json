@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mijn muziek",
+  "description": "\"Speel wat muziek\" speelt muziek die je leuk vindt: je stijlen en artiesten, en anders meer van wat je het laatst hoorde.",
+  "examples": [
+    "speel wat muziek",
+    "speel wat jazz",
+    "ik hou van jazz",
+    "voeg Doe Maar toe aan mijn muziek",
+    "ik hou van deze muziek",
+    "wat is mijn muziek"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

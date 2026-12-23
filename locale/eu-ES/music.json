@@ -1,0 +1,98 @@
+{
+ "styles": {
+  "local": [
+   "euskal musika",
+   "euskarazko musika"
+  ],
+  "jazz": [
+   "jazz musika",
+   "jazza",
+   "jazz"
+  ],
+  "rock": [
+   "rock musika",
+   "rocka",
+   "rock"
+  ],
+  "pop": [
+   "pop musika",
+   "popa",
+   "pop"
+  ],
+  "classical": [
+   "musika klasikoa",
+   "klasikoa"
+  ],
+  "soul": [
+   "soul musika",
+   "soula",
+   "soul"
+  ],
+  "blues": [
+   "blues musika",
+   "bluesa",
+   "blues"
+  ],
+  "country": [
+   "country musika",
+   "countrya",
+   "country"
+  ],
+  "folk": [
+   "folk musika",
+   "folka",
+   "folk",
+   "herri musika"
+  ],
+  "electronic": [
+   "musika elektronikoa",
+   "elektronikoa"
+  ],
+  "hiphop": [
+   "hip hopa",
+   "hip hop",
+   "rapa",
+   "rap"
+  ],
+  "metal": [
+   "heavy metala",
+   "heavy metal",
+   "metala",
+   "metal"
+  ],
+  "reggae": [
+   "reggaea",
+   "reggae"
+  ],
+  "calm": [
+   "musika lasaia",
+   "lasaia"
+  ]
+ },
+ "filler": [
+  "pixka bat",
+  "gehiago",
+  "musika",
+  "ona"
+ ],
+ "music": [
+  "musika",
+  "musika pixka bat",
+  "nire musika",
+  "musika ona",
+  "abesti bat",
+  "zerbait"
+ ],
+ "say": {
+  "added": "Gogoratuko dut. Zure musikan sartu dut: {what}.",
+  "there": "Lehendik ere zure musikan dago: {what}.",
+  "removed": "Zure musikatik kendu dut: {what}.",
+  "not_there": "Hori ez zegoen zure musikan.",
+  "list": "Hau da zure musika: {what}.",
+  "list_none": "Oraindik ez duzu ezer aukeratu. Esan, adibidez: jazza gustatzen zait.",
+  "and": "eta",
+  "this_none": "Ez dakit nor ari den jotzen. Esan, adibidez: gehitu Ken Zazpi nire musikara.",
+  "unknown": "Ez dut ulertu. Esan, adibidez: jazza gustatzen zait.",
+  "guess": "Hau jarriko dut: {what}. Esan, adibidez: jazza gustatzen zait, eta gogoratuko dut."
+ }
+}

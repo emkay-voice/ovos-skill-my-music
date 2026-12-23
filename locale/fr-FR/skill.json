@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ma musique",
+  "description": "« Mets de la musique » joue la musique que tu aimes : tes styles et tes artistes, et sinon la suite de ce que tu as écouté en dernier.",
+  "examples": [
+    "mets de la musique",
+    "mets du jazz",
+    "j'aime le jazz",
+    "ajoute Stromae à ma musique",
+    "j'aime cette chanson",
+    "quelle est ma musique"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

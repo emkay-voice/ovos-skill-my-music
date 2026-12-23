@@ -1,0 +1,88 @@
+{
+ "styles": {
+  "local": [
+   "Nederlandse muziek",
+   "Nederlandstalige muziek"
+  ],
+  "jazz": [
+   "jazz",
+   "jazzmuziek"
+  ],
+  "rock": [
+   "rock",
+   "rockmuziek"
+  ],
+  "pop": [
+   "pop",
+   "popmuziek"
+  ],
+  "classical": [
+   "klassieke muziek",
+   "klassiek"
+  ],
+  "soul": [
+   "soul",
+   "soulmuziek"
+  ],
+  "blues": [
+   "blues",
+   "bluesmuziek"
+  ],
+  "country": [
+   "country",
+   "countrymuziek"
+  ],
+  "folk": [
+   "volksmuziek",
+   "folk"
+  ],
+  "electronic": [
+   "elektronische muziek",
+   "elektronisch"
+  ],
+  "hiphop": [
+   "hiphop",
+   "hip hop",
+   "rap"
+  ],
+  "metal": [
+   "heavy metal",
+   "metal"
+  ],
+  "reggae": [
+   "reggae"
+  ],
+  "calm": [
+   "rustige muziek",
+   "kalme muziek"
+  ]
+ },
+ "filler": [
+  "wat",
+  "een beetje",
+  "meer",
+  "muziek",
+  "goede"
+ ],
+ "music": [
+  "muziek",
+  "wat muziek",
+  "een beetje muziek",
+  "mijn muziek",
+  "goede muziek",
+  "een liedje",
+  "iets"
+ ],
+ "say": {
+  "added": "Dat onthoud ik. {what} hoort nu bij je muziek.",
+  "there": "{what} hoort al bij je muziek.",
+  "removed": "{what} hoort niet meer bij je muziek.",
+  "not_there": "Dat hoorde niet bij je muziek.",
+  "list": "Je muziek is {what}.",
+  "list_none": "Je hebt nog niets gekozen. Zeg bijvoorbeeld: ik hou van jazz.",
+  "and": "en",
+  "this_none": "Ik weet niet wie er speelt. Zeg bijvoorbeeld: voeg Doe Maar toe aan mijn muziek.",
+  "unknown": "Dat begreep ik niet. Zeg bijvoorbeeld: ik hou van jazz.",
+  "guess": "Ik neem wat {what}. Zeg bijvoorbeeld: ik hou van jazz, dan onthoud ik het."
+ }
+}

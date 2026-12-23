@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "My music",
+  "description": "\"Play some music\" plays music you like: your styles and artists, and else more of what you heard last.",
+  "examples": [
+    "play some music",
+    "play some jazz",
+    "I like jazz",
+    "add Queen to my music",
+    "I like this song",
+    "what is my music"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

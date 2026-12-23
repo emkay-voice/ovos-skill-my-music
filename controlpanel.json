@@ -1,0 +1,98 @@
+{
+ "controlpanel": 1,
+ "id": "my-music",
+ "title": "mym.title",
+ "group": "music",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.my_music.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "mym.intro"
+  },
+  {
+   "type": "status",
+   "query": "ovos.my_music.status",
+   "refresh": 15,
+   "rows": [
+    {
+     "label": "mym.chosen",
+     "value": "{chosen}",
+     "empty": "mym.chosen.none"
+    },
+    {
+     "label": "mym.last",
+     "value": "{last}",
+     "empty": "mym.last.none"
+    }
+   ],
+   "actions": [
+    {
+     "label": "mym.forget",
+     "send": "ovos.my_music.forget",
+     "when": "last",
+     "privileged": false,
+     "done": "mym.forget.done"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "heading": "mym.styles",
+   "query": "ovos.my_music.styles",
+   "items": "styles",
+   "key": "id",
+   "title": "{name}",
+   "text": "{who}",
+   "actions": [
+    {
+     "label": "mym.like",
+     "send": "ovos.my_music.add",
+     "when": "off",
+     "privileged": false
+    },
+    {
+     "label": "mym.drop",
+     "send": "ovos.my_music.remove",
+     "when": "on",
+     "privileged": false
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "heading": "mym.artists",
+   "query": "ovos.my_music.artists",
+   "items": "artists",
+   "key": "id",
+   "title": "{name}",
+   "empty": "mym.artists.none",
+   "refresh": 10,
+   "actions": [
+    {
+     "label": "mym.drop",
+     "send": "ovos.my_music.remove",
+     "privileged": false
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "mym.add",
+   "query": "ovos.my_music.form",
+   "save": {
+    "send": "ovos.my_music.add",
+    "label": "mym.add.button"
+   },
+   "fields": [
+    {
+     "name": "artist",
+     "label": "mym.artist",
+     "type": "text",
+     "max_length": 80,
+     "hint": "mym.artist.hint"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Minha música",
+  "description": "\"Toque música\" toca a música de que você gosta: seus estilos e artistas e, se não, mais do que você ouviu por último.",
+  "examples": [
+    "toque música",
+    "toque um pouco de jazz",
+    "eu gosto de jazz",
+    "adicione Djavan à minha música",
+    "eu gosto dessa música",
+    "qual é a minha música"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}

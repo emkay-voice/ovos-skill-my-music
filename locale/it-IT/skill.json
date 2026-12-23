@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pip_spec": "ovos-skill-my-music",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La mia musica",
+  "description": "«Metti un po' di musica» suona la musica che ti piace: i tuoi stili e artisti, e altrimenti altro di ciò che hai ascoltato per ultimo.",
+  "examples": [
+    "metti un po' di musica",
+    "metti del jazz",
+    "mi piace il jazz",
+    "aggiungi Mina alla mia musica",
+    "mi piace questa canzone",
+    "qual è la mia musica"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png"
+}
